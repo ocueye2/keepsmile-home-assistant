@@ -55,7 +55,15 @@ Home Assistant automations cover timers better anyway.
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (Home Assistant 2026.11+)
+
+Go to **Settings → Marketplace → Add from link** and enter
+`https://github.com/ocueye2/keepsmile-home-assistant`, then install
+**Keepsmile LED** and restart Home Assistant. Your strip should then be
+discovered automatically under **Settings → Devices & services**;
+otherwise choose **Add integration → Keepsmile LED**.
+
+### HACS
 
 1. In HACS, open the ⋮ menu → **Custom repositories**.
 2. Add `https://github.com/ocueye2/keepsmile-home-assistant` with
