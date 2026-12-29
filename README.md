@@ -5,6 +5,8 @@ Keepsmile app, no cloud account, no extra bridge hardware. The strip talks
 Bluetooth LE to Home Assistant itself (or to an ESPHome Bluetooth proxy in
 range of it).
 
+> [themooer1/keepsmile_homeassistant](https://github.com/themooer1/keepsmile_homeassistant) and forks worked for me in the passed but kinda broke along the way so i made (vibecoded) my own (I just needed a quick fix)
+
 ## Supported strips
 
 Keepsmile sold two controller generations under the same name, and they
